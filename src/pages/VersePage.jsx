@@ -250,6 +250,36 @@ function VersePage() {
         </section>
       )}
 
+    <nav className="verse-navigation">
+      {data.navigation.previous !== null ? (
+        <Link
+          to={`/scriptures/${scriptureSlug}/${chapterNumber}/${data.navigation.previous}`}
+          className="verse-nav-button"
+        >
+          <span className="verse-nav-label">PREVIOUS</span>
+          <span className="verse-nav-text">
+            ← Verse {data.navigation.previous}
+          </span>
+        </Link>
+      ) : (
+        <div />
+      )}
+
+      {data.navigation.next !== null ? (
+        <Link
+          to={`/scriptures/${scriptureSlug}/${chapterNumber}/${data.navigation.next}`}
+          className="verse-nav-button verse-nav-next"
+        >
+          <span className="verse-nav-label">NEXT</span>
+          <span className="verse-nav-text">
+            Verse {data.navigation.next} →
+          </span>
+        </Link>
+      ) : (
+        <div />
+      )}
+    </nav>
+
     </main>
   );
 }

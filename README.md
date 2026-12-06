@@ -1,16 +1,119 @@
-# React + Vite
+# Shastra Path
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Shastra Path is an experimental digital scripture-reading platform designed to make the study of India's spiritual literature simple, organized, and accessible.
 
-Currently, two official plugins are available:
+The project brings scripture text and supporting study material together in a clean reading experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Scripture library
+- Scripture and chapter navigation
+- Verse reader
+- Sanskrit text
+- Transliteration
+- Translations
+- Word meanings
+- Purports / commentaries
+- Topics
+- Related verses
+- Previous and next verse navigation
+- Search across scripture content
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- React Router
+- CSS
+
+### Backend / Database
+
+- Supabase
+- PostgreSQL
+- Supabase RPC functions
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   └── Navbar.jsx
+├── pages/
+│   ├── Home.jsx
+│   ├── Scriptures.jsx
+│   ├── ScripturePage.jsx
+│   ├── ChapterPage.jsx
+│   ├── VersePage.jsx
+│   └── SearchPage.jsx
+├── lib/
+│   └── supabase.js
+├── App.jsx
+├── main.jsx
+└── index.css
+
+## Getting Started
+
+Clone the repository and install the dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will then be available at the local development URL shown by Vite.
+
+## Database
+
+Shastra Path currently uses PostgreSQL through Supabase.
+
+The database is structured around:
+
+- Scriptures
+- Sections
+- Chapters
+- Verses
+- Sources
+- Verse content
+- Word meanings
+- Topics
+- Verse references
+
+The architecture is designed to support multiple scriptures and multiple translation/commentary sources.
+
+## Vision
+
+The current version is an experimental foundation.
+
+The long-term vision is to develop Shastra Path into a deeper scripture-study platform with features such as:
+
+- Advanced search
+- Cross-references
+- Topic-based exploration
+- Multiple translation and commentary sources
+- Bookmarks and reading history
+- Audio
+- Better mobile reading
+- Semantic search
+- AI-assisted scripture exploration
+
+The goal is to make it easier not only to read a verse, but also to understand its context and discover its connections with other verses and teachings.
+
+## Status
+
+🚧 **Experimental / In Development**
+
+Shastra Path is actively being developed, and the structure, features, and database may continue to evolve.

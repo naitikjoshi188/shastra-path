@@ -7,6 +7,7 @@ import Scriptures from './pages/Scriptures';
 import ScripturePage from './pages/ScripturePage';
 import ChapterPage from './pages/ChapterPage';
 import VersePage from './pages/VersePage';
+import SearchPage from './pages/SearchPage';
 
 function App() {
   return (
@@ -31,6 +32,11 @@ function App() {
         <Route
           path="/scriptures/:scriptureSlug/:chapterNumber/:verseNumber"
           element={<VersePage />}
+        />
+
+        <Route
+          path="/search"
+          element={<SearchPage/>}
         />
       </Routes>
     </>
